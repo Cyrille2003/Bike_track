@@ -2,7 +2,7 @@
 
 This 
 
-# Dependencies
+## Dependencies
 pathlib, cv2, pandas, numpy, matplotlib, scipy, ultralytics, subprocess, datetime.
 
 In order to install all of these libraries at once, execute the following in your terminal:
