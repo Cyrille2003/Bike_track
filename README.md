@@ -1,7 +1,20 @@
 ﻿# Bike_track
 
+This 
+
+# Dependencies
+pathlib, cv2, pandas, numpy, matplotlib, scipy, ultralytics, subprocess, datetime.
+
+In order to install all of these libraries at once, execute the following in your terminal:
+```txt
+python -m pip install opencv-python pandas numpy matplotlib scipy ultralytics
+```
+
+
+## Execution
 In order to execute the code and get 
   1. accelerations
   2. speeds
   3. positions
+
 according to time, please run graphs.py.
