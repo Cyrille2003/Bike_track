@@ -66,9 +66,9 @@ for v in ("A", "B", "C"):
     accelerations = (speeds[1:] - speeds[:-1]) / DT
 
     distances, speeds, accelerations = lissage(distances), lissage(speeds), lissage(accelerations)
-    ax1.plot(time, -1 * distances, label=v)
-    ax2.plot(time[1:], -1 * speeds *3.6, label=v)
-    ax3.plot(time[2:], -1 * accelerations, label=v)
+    ax1.plot(time, distances, label=v, linewidth=0.5)
+    ax2.plot(time[1:], -1 * speeds *3.6, label=v, linewidth=0.5)
+    ax3.plot(time[2:], -1 * accelerations, label=v, linewidth=0.5)
     
 
 ax1.set_xlabel("Temps $[s]$")
@@ -82,5 +82,6 @@ for ax in (ax1, ax2, ax3):
     ax.grid()
     ax.legend()
 plt.tight_layout()
+plt.savefig("Graphique_Résultats.png")
 afficher_video_avec_velos("A")
 plt.show()
