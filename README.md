@@ -17,4 +17,4 @@ In order to execute the code and get
   2. speeds
   3. positions
 
-according to time, please run graphs.py.
+according to time, please run graphs.py. If execution does not work, you can also **look at the graph "Graphique_Résultats.png".**
