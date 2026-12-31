@@ -1,6 +1,6 @@
 ﻿# Bike_track
 
-This 
+This repository analyses 3 videos of me braking on my bike. The goal is to get positions, speeds and accelerations of the bike, using computer vision.
 
 ## Dependencies
 pathlib, cv2, pandas, numpy, matplotlib, scipy, ultralytics, subprocess, datetime.
